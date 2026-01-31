@@ -32,7 +32,7 @@ else:
 
 
 #Sammulugeja
-
+#
 
 goal = 10000
 steps = int(input("Mitu sammu oled juba teinud?"))
@@ -47,4 +47,4 @@ elif percent < 75:
 elif percent < 100:
     print("Suureparane, oled peaaegu kohal!")
 else:
-    print("Palju onne, oled oma eesmargi taitnud!")
+    print("Palju onne, oled oma eesmargi taitnud!") 
